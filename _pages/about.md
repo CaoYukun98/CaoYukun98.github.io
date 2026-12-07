@@ -52,9 +52,21 @@ redirect_from:
 
 
 
-<h3 class="pub-group-title">First / Corresponding Author <span class="pub-note">(# = corresponding author)</span> <span class="pub-count" data-pub-count>12 papers</span></h3>
+<h3 class="pub-group-title">First / Corresponding Author <span class="pub-note">(# = corresponding author)</span> <span class="pub-count" data-pub-count>13 papers</span></h3>
 
 <ul class="pub-list">
+  <li class="pub-item">
+    <div class="pub-tags"><span class="pub-venue-tag">AAAI 27</span><span class="pub-ccf pub-ccf-a">CCF-A</span></div>
+    <div class="pub-title">GridForm: Graph-Grounded LLM Agents for Verifiable Optimal Power Flow Modeling</div>
+    <div class="pub-authors">Zike Yuan, Chengwei Zhang, Jianzhi Yan, Le Liu, Cai Ke, Tao He, Han Zhang, Yue Yu, Hui Wang, <strong>Yukun Cao <sup>#</sup></strong></div>
+    <div class="pub-meta"><em>The 41st AAAI Conference on Artificial Intelligence (AAAI 2027)</em>. <span class="pub-link pub-link--pending" title="Link coming soon">Paper (coming soon)</span></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-tags"><span class="pub-venue-tag">AAAI 27</span><span class="pub-ccf pub-ccf-a">CCF-A</span></div>
+    <div class="pub-title">EGL-SCA: Structural Credit Assignment for Co-Evolving Instructions and Tools in Graph Reasoning Agents</div>
+    <div class="pub-authors">Zike Yuan, <strong>Yukun Cao <sup>Co-First</sup></strong>, Han Zhang, Jianzhi Yan, Le Liu, Cai Ke, Yue Yu, Hui Wang, Ming Liu, Bing Qin</div>
+    <div class="pub-meta"><em>The 41st AAAI Conference on Artificial Intelligence (AAAI 2027)</em>. <a class="pub-link" href="https://arxiv.org/abs/2605.10366" target="_blank" rel="noopener">Paper</a></div>
+  </li>
   <li class="pub-item">
     <div class="pub-tags"><span class="pub-venue-tag">ACL 26-Main</span><span class="pub-ccf pub-ccf-a">CCF-A</span></div>
     <div class="pub-title">KG-ViP: Bridging Knowledge Grounding and Visual Perception in Multi-modal LLMs for Visual Question Answering</div>
@@ -114,12 +126,6 @@ redirect_from:
     <div class="pub-title">Meta-sketch: A Neural Data Structure for Estimating Item Frequencies of Data Streams</div>
     <div class="pub-authors"><strong>Yukun Cao</strong>, Yuan Feng, Xike Xie</div>
     <div class="pub-meta"><em>Thirty-Seventh AAAI Conference on Artificial Intelligence (AAAI 2023), <strong>Oral (Rate:11%)</strong></em>. <a class="pub-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/25846" target="_blank" rel="noopener">Paper</a></div>
-  </li>
-  <li class="pub-item">
-    <div class="pub-tags"><span class="pub-venue-tag">arXiv 2026</span></div>
-    <div class="pub-title">EGL-SCA: Structural Credit Assignment for Co-Evolving Instructions and Tools in Graph Reasoning Agents</div>
-    <div class="pub-authors">Zike Yuan, <strong>Yukun Cao <sup>Co-First</sup></strong>, Han Zhang, Jianzhi Yan, Le Liu, Cai Ke, Yue Yu, Hui Wang, Ming Liu, Bing Qin</div>
-    <div class="pub-meta"><em>arXiv preprint arXiv:2605.10366</em>. <a class="pub-link" href="https://arxiv.org/abs/2605.10366" target="_blank" rel="noopener">Paper</a></div>
   </li>
   <li class="pub-item">
     <div class="pub-tags"><span class="pub-venue-tag">arXiv 2026</span></div>
