@@ -52,7 +52,7 @@ redirect_from:
 
 
 
-<h3 class="pub-group-title">First / Corresponding Author <span class="pub-note">(# = corresponding author)</span> <span class="pub-count" data-pub-count>13 papers</span></h3>
+<h3 class="pub-group-title">First / Corresponding Author <span class="pub-note">(# = corresponding author)</span> <span class="pub-count" data-pub-count>12 papers</span></h3>
 
 <ul class="pub-list">
   <li class="pub-item">
@@ -60,12 +60,6 @@ redirect_from:
     <div class="pub-title">GridForm: Graph-Grounded LLM Agents for Verifiable Optimal Power Flow Modeling</div>
     <div class="pub-authors">Zike Yuan, Chengwei Zhang, Jianzhi Yan, Le Liu, Cai Ke, Tao He, Han Zhang, Yue Yu, Hui Wang, <strong>Yukun Cao <sup>#</sup></strong></div>
     <div class="pub-meta"><em>The 41st AAAI Conference on Artificial Intelligence (AAAI 2027)</em>. <span class="pub-link pub-link--pending" title="Link coming soon">Paper (coming soon)</span></div>
-  </li>
-  <li class="pub-item">
-    <div class="pub-tags"><span class="pub-venue-tag">AAAI 27</span><span class="pub-ccf pub-ccf-a">CCF-A</span></div>
-    <div class="pub-title">EGL-SCA: Structural Credit Assignment for Co-Evolving Instructions and Tools in Graph Reasoning Agents</div>
-    <div class="pub-authors">Zike Yuan, <strong>Yukun Cao <sup>Co-First</sup></strong>, Han Zhang, Jianzhi Yan, Le Liu, Cai Ke, Yue Yu, Hui Wang, Ming Liu, Bing Qin</div>
-    <div class="pub-meta"><em>The 41st AAAI Conference on Artificial Intelligence (AAAI 2027)</em>. <a class="pub-link" href="https://arxiv.org/abs/2605.10366" target="_blank" rel="noopener">Paper</a></div>
   </li>
   <li class="pub-item">
     <div class="pub-tags"><span class="pub-venue-tag">ACL 26-Main</span><span class="pub-ccf pub-ccf-a">CCF-A</span></div>
@@ -137,12 +131,18 @@ redirect_from:
 
 <details class="pub-collapsible">
   <summary title="Expand or collapse other publications">
-    <span class="pub-group-title pub-group-other">Other Publications <span class="pub-count" data-pub-count>9 papers</span><span class="pub-toggle-wrap" aria-hidden="true"><span class="pub-toggle-text"></span><span class="pub-toggle"></span></span></span>
+    <span class="pub-group-title pub-group-other">Other Publications <span class="pub-count" data-pub-count>10 papers</span><span class="pub-toggle-wrap" aria-hidden="true"><span class="pub-toggle-text"></span><span class="pub-toggle"></span></span></span>
   </summary>
 
 
 
 <ul class="pub-list">
+  <li class="pub-item">
+    <div class="pub-tags"><span class="pub-venue-tag">AAAI 27</span><span class="pub-ccf pub-ccf-a">CCF-A</span></div>
+    <div class="pub-title">EGL-SCA: Structural Credit Assignment for Co-Evolving Instructions and Tools in Graph Reasoning Agents</div>
+    <div class="pub-authors">Zike Yuan, <strong>Yukun Cao</strong>, Han Zhang, Jianzhi Yan, Le Liu, Cai Ke, Yue Yu, Hui Wang, Ming Liu, Bing Qin</div>
+    <div class="pub-meta"><em>The 41st AAAI Conference on Artificial Intelligence (AAAI 2027)</em>. <a class="pub-link" href="https://arxiv.org/abs/2605.10366" target="_blank" rel="noopener">Paper</a></div>
+  </li>
   <li class="pub-item">
     <div class="pub-tags"><span class="pub-venue-tag">ICML 26-Regular Paper</span><span class="pub-ccf pub-ccf-a">CCF-A</span></div>
     <div class="pub-title">Identify Critical KV Cache in LLM Inference from an Output Perturbation Perspective</div>
